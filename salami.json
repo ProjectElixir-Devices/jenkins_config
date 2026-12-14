@@ -1,0 +1,9 @@
+{
+    "DEVICE": "salami",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_oneplus_salami",
+    "DIR": "device/oneplus/salami",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
+}

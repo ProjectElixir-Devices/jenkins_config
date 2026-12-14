@@ -1,0 +1,9 @@
+{
+    "DEVICE": "mondrian",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_mondrian",
+    "DIR": "device/xiaomi/mondrian",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
+}

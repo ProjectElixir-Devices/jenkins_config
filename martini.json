@@ -1,0 +1,9 @@
+{
+    "DEVICE": "martini",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_oneplus_martini",
+    "DIR": "device/oneplus/martini",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
+}

@@ -1,0 +1,9 @@
+{
+    "DEVICE": "avalon",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_oneplus_avalon",
+    "DIR": "device/oneplus/avalon",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
+}

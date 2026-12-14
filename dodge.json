@@ -1,0 +1,9 @@
+{
+    "DEVICE": "dodge",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_oneplus_dodge",
+    "DIR": "device/oneplus/dodge",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
+}

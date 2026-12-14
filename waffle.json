@@ -1,0 +1,9 @@
+{
+    "DEVICE": "waffle",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_oneplus_waffle",
+    "DIR": "device/oneplus/waffle",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
+}

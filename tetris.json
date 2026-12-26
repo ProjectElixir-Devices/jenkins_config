@@ -1,0 +1,6 @@
+{
+    "DEVICE": "tetris",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_nothing_Tetris.git",
+    "DIR": "device/nothing/tetris",
+    "BUILD_TYPE": "user"
+  }

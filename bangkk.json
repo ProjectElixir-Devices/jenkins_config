@@ -3,5 +3,7 @@
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_motorola_bangkk",
     "DIR": "device/motorola/bangkk",
     "BUILD_TYPE": "eng",
-    "UPLOAD_RECOVERY": true
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

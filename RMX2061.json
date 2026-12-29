@@ -1,6 +1,9 @@
 {
-  "DEVICE": "RMX2061",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_RMX2061",
-  "DIR": "device/realme/RMX2061",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "RMX2061",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_RMX2061",
+    "DIR": "device/realme/RMX2061",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

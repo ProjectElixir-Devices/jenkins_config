@@ -3,5 +3,7 @@
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_miatoll",
     "DIR": "device/xiaomi/miatoll",
     "BUILD_TYPE": "user",
-    "UPLOAD_RECOVERY": true
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

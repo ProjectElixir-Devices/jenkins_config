@@ -1,7 +1,9 @@
 {
-  "DEVICE": "surya",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_surya",
-  "DIR": "device/xiaomi/surya",
-  "BUILD_TYPE": "userdebug",
-  "UPLOAD_RECOVERY": true
+    "DEVICE": "surya",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_surya",
+    "DIR": "device/xiaomi/surya",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

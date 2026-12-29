@@ -2,5 +2,8 @@
     "DEVICE": "garnet",
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_garnet",
     "DIR": "device/xiaomi/garnet",
-    "BUILD_TYPE": "user"
-  }
+    "BUILD_TYPE": "user",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
+}

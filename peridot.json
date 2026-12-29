@@ -1,9 +1,9 @@
 {
-  "DEVICE": "peridot",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_peridot",
-  "DIR": "device/xiaomi/peridot",
-  "BUILD_TYPE": "userdebug",
-  "UPLOAD_RECOVERY": true,
-  "IS_PIXEL": false,
-  "SHOW_STATUS": true
+    "DEVICE": "peridot",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_peridot",
+    "DIR": "device/xiaomi/peridot",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

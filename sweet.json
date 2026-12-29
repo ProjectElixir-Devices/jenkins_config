@@ -2,5 +2,8 @@
     "DEVICE": "sweet",
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_sweet",
     "DIR": "device/xiaomi/sweet",
-    "BUILD_TYPE": "user"
+    "BUILD_TYPE": "user",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

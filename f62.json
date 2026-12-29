@@ -3,5 +3,7 @@
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_samsung_f62",
     "DIR": "device/samsung/f62",
     "BUILD_TYPE": "userdebug",
-    "UPLOAD_RECOVERY": true
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

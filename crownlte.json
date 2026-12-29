@@ -1,6 +1,9 @@
 {
-  "DEVICE": "crownlte",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_samsung_crownlte",
-  "DIR": "device/samsung/crownlte",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "crownlte",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_samsung_crownlte",
+    "DIR": "device/samsung/crownlte",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

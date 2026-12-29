@@ -1,6 +1,9 @@
 {
-  "DEVICE": "begonia",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_redmi_begonia",
-  "DIR": "device/redmi/begonia",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "begonia",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_redmi_begonia",
+    "DIR": "device/redmi/begonia",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

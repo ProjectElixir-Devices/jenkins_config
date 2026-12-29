@@ -1,6 +1,9 @@
 {
-  "DEVICE": "vayu",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_vayu",
-  "DIR": "device/xiaomi/vayu",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "vayu",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_vayu",
+    "DIR": "device/xiaomi/vayu",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

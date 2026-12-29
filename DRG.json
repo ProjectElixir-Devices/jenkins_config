@@ -3,5 +3,7 @@
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_nokia_DRG",
     "DIR": "device/nokia/DRG",
     "BUILD_TYPE": "userdebug",
-    "UPLOAD_RECOVERY": true
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

@@ -1,7 +1,9 @@
 {
-  "DEVICE": "instantnoodle",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_oneplus_instantnoodle",
-  "DIR": "device/oneplus/instantnoodle",
-  "BUILD_TYPE": "userdebug",
-  "UPLOAD_RECOVERY": true
+    "DEVICE": "instantnoodle",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_oneplus_instantnoodle",
+    "DIR": "device/oneplus/instantnoodle",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

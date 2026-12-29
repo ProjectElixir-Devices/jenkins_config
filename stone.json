@@ -1,8 +1,9 @@
 {
-  "DEVICE": "stone",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_stone",
-  "DIR": "device/xiaomi/stone",
-  "BUILD_TYPE": "userdebug",
-  "UPLOAD_RECOVERY": true,
-  "IS_PIXEL" : true
+    "DEVICE": "stone",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_stone",
+    "DIR": "device/xiaomi/stone",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

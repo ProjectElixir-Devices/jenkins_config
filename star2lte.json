@@ -1,6 +1,9 @@
 {
-  "DEVICE": "star2lte",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_samsung_star2lte",
-  "DIR": "device/samsung/star2lte",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "star2lte",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_samsung_star2lte",
+    "DIR": "device/samsung/star2lte",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

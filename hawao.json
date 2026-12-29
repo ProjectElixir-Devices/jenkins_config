@@ -1,6 +1,9 @@
 {
-  "DEVICE": "hawao",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_motorola_hawao",
-  "DIR": "device/motorola/hawao",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "hawao",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_motorola_hawao",
+    "DIR": "device/motorola/hawao",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

@@ -1,6 +1,9 @@
 {
-  "DEVICE": "raphael",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_raphael",
-  "DIR": "device/xiaomi/raphael",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "raphael",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_raphael",
+    "DIR": "device/xiaomi/raphael",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

@@ -2,5 +2,8 @@
     "DEVICE": "RMX1971",
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_RMX1971",
     "DIR": "device/realme/RMX1971",
-    "BUILD_TYPE": "eng"
+    "BUILD_TYPE": "eng",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

@@ -1,6 +1,9 @@
 {
-  "DEVICE": "rhode",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_motorola_rhode",
-  "DIR": "device/motorola/rhode",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "rhode",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_motorola_rhode",
+    "DIR": "device/motorola/rhode",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

@@ -1,8 +1,9 @@
 {
-  "DEVICE": "Pong",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_nothing_Pong",
-  "DIR": "device/nothing/Pong",
-  "BUILD_TYPE": "userdebug",
-  "UPLOAD_RECOVERY": true,
-  "IS_PIXEL" : true
+    "DEVICE": "Pong",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_nothing_Pong",
+    "DIR": "device/nothing/Pong",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }

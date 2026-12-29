@@ -1,6 +1,9 @@
 {
-  "DEVICE": "merlinx",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_merlinx",
-  "DIR": "device/xiaomi/merlinx",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "merlinx",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_merlinx",
+    "DIR": "device/xiaomi/merlinx",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

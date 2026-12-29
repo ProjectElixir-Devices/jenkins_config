@@ -1,6 +1,9 @@
 {
-  "DEVICE": "RMX3371",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_rmx3371",
-  "DIR": "device/realme/RMX3371",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "RMX3371",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_rmx3371",
+    "DIR": "device/realme/RMX3371",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

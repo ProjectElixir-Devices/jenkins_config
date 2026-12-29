@@ -3,5 +3,7 @@
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_sony_pdx206",
     "DIR": "device/sony/pdx206",
     "BUILD_TYPE": "user",
-    "UPLOAD_RECOVERY": true
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

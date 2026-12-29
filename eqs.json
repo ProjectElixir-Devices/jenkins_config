@@ -4,5 +4,6 @@
     "DIR": "device/motorola/eqs",
     "BUILD_TYPE": "user",
     "UPLOAD_RECOVERY": true,
-    "IS_PIXEL": true
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

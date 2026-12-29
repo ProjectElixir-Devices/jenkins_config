@@ -2,5 +2,8 @@
     "DEVICE": "a51",
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_samsung_a51",
     "DIR": "device/samsung/a51",
-    "BUILD_TYPE": "userdebug"
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

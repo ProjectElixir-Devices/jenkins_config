@@ -1,7 +1,9 @@
 {
-  "DEVICE": "lmi",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_lmi",
-  "DIR": "device/xiaomi/lmi",
-  "BUILD_TYPE": "user",
-  "UPLOAD_RECOVERY": true
+    "DEVICE": "lmi",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_lmi",
+    "DIR": "device/xiaomi/lmi",
+    "BUILD_TYPE": "user",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

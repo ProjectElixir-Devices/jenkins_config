@@ -1,6 +1,9 @@
 {
-  "DEVICE": "bladerunner",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_bladerunner",
-  "DIR": "device/realme/bladerunner",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "bladerunner",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_bladerunner",
+    "DIR": "device/realme/bladerunner",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

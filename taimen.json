@@ -1,7 +1,9 @@
 {
-  "DEVICE": "taimen",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_google_taimen",
-  "DIR": "device/google/taimen",
-  "BUILD_TYPE": "user",
-  "UPLOAD_RECOVERY": true
+    "DEVICE": "taimen",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_google_taimen",
+    "DIR": "device/google/taimen",
+    "BUILD_TYPE": "user",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": true,
+    "SHOW_STATUS": false
 }

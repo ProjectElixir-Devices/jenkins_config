@@ -2,5 +2,8 @@
     "DEVICE": "citrus",
     "REPO": "https://github.com/imannig/device_xiaomi_citrus",
     "DIR": "device/xiaomi/citrus",
-    "BUILD_TYPE": "userdebug"
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

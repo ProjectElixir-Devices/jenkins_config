@@ -1,6 +1,9 @@
 {
-  "DEVICE": "selene",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_selene",
-  "DIR": "device/xiaomi/selene",
-  "BUILD_TYPE": "userdebug"
+    "DEVICE": "selene",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_selene",
+    "DIR": "device/xiaomi/selene",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

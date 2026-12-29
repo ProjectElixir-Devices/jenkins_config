@@ -1,7 +1,9 @@
 {
-  "DEVICE": "walleye",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_google_walleye",
-  "DIR": "device/google/walleye",
-  "BUILD_TYPE": "user",
-  "UPLOAD_RECOVERY": true
+    "DEVICE": "walleye",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_google_walleye",
+    "DIR": "device/google/walleye",
+    "BUILD_TYPE": "user",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": true,
+    "SHOW_STATUS": false
 }

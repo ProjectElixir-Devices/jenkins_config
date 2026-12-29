@@ -2,5 +2,8 @@
     "DEVICE": "tetris",
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_nothing_Tetris.git",
     "DIR": "device/nothing/tetris",
-    "BUILD_TYPE": "user"
-  }
+    "BUILD_TYPE": "user",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
+}

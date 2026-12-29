@@ -2,5 +2,8 @@
     "DEVICE": "flame",
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_google_coral",
     "DIR": "device/google/coral",
-    "BUILD_TYPE": "userdebug"
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": true,
+    "SHOW_STATUS": false
 }

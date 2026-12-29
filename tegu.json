@@ -1,0 +1,9 @@
+{
+    "DEVICE": "tegu",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_google_tegu",
+    "DIR": "device/google/tegu",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": true,
+    "SHOW_STATUS": true
+}

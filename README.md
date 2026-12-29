@@ -4,7 +4,7 @@
 
 ## Jenkins Configs — Project Elixir Android 17 シ
 
-Central Jenkins build parameter repository read by **Elixir Robot** to build official **Project Elixir v7.0 (Android 17 · `cb`)** device trees automatically.
+Central Jenkins build parameter repository read by **Elixir Robot** to build official **Project Elixir v7.0 (Android 17 · `cb` / `lineage-24.0`)** device trees automatically.
 
 ### Maintainer JSON Template (`<codename>.json`)
 

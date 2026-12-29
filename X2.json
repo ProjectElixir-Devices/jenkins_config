@@ -2,5 +2,8 @@
     "DEVICE": "X2",
     "REPO": "https://github.com/ProjectElixir-Devices/android_device_realme_X2",
     "DIR": "device/realme/X2",
-    "BUILD_TYPE": "userdebug"
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": false
 }

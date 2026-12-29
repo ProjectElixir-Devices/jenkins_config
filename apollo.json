@@ -1,7 +1,9 @@
 {
-  "DEVICE": "apollo",
-  "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_apollo",
-  "DIR": "device/xiaomi/apollo",
-  "BUILD_TYPE": "userdebug",
-  "UPLOAD_RECOVERY": true
+    "DEVICE": "apollo",
+    "REPO": "https://github.com/ProjectElixir-Devices/android_device_xiaomi_apollo",
+    "DIR": "device/xiaomi/apollo",
+    "BUILD_TYPE": "userdebug",
+    "UPLOAD_RECOVERY": true,
+    "IS_PIXEL": false,
+    "SHOW_STATUS": true
 }
